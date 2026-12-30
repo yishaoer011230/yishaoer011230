@@ -1,15 +1,19 @@
-## AI 应用开发 × 创意编程
-
-我把个人主页做成了一台扭蛋机。转动摇柄，就能抽到我的一个项目。
-
 <p align="center">
-  <a href="https://yishaoer011230.github.io/gacha-park/"><img src="./gacha.gif" alt="仲夏夜扭蛋机 · 打开交互主页" width="49%"></a>
-  <a href="https://github.com/yishaoer011230/DDWo"><img src="./doors.gif" alt="哒哒坞 · 打开动画项目与版本记录" width="49%"></a>
+  <img width="100%" src="./forest.svg" alt="yishaoer011230 · AI 应用与创意编程｜Python、TypeScript、Vue 3、FastAPI、Three.js、GSAP 与 Godot">
 </p>
 
-**[仲夏夜扭蛋机](https://yishaoer011230.github.io/gacha-park/)**　用 Three.js 和 GSAP 做出从线稿到夜景的游乐园。 [查看源码 ↗](https://github.com/yishaoer011230/gacha-park)
+<p align="center">
+  <a href="https://yishaoer011230.github.io/gacha-park/"><strong>仲夏夜 · 体验交互主页</strong></a>　 /　 <a href="https://github.com/yishaoer011230/gacha-park">查看源码</a>　 /　 <a href="https://github.com/yishaoer011230/DDWo"><strong>哒哒坞 · 动画与版本记录</strong></a>
+</p>
 
-**[哒哒坞 DDWo](https://github.com/yishaoer011230/DDWo)**　把日常记忆放进掌机世界。一片落叶成了小屋的屋顶，一年后它还在那里。
+<p align="center">
+  <a href="https://yishaoer011230.github.io/gacha-park/"><img src="./gacha.gif" alt="仲夏夜 · 游乐园从白昼到入夜" width="49%"></a>
+  <a href="https://github.com/yishaoer011230/DDWo"><img src="./doors.gif" alt="哒哒坞 · 秋日车站的三扇门" width="49%"></a>
+</p>
+
+**仲夏夜**　我把个人主页做成了一台扭蛋机。转动星形摇柄，就能抽到一个项目。
+
+**哒哒坞**　我把日常记忆放进掌机世界。一片落叶成了小屋的屋顶，一年后它还在那里。
 
 ### 三维资产总览
 
@@ -32,6 +36,4 @@
 
 ### TeamDesk · 用口语提问，能找到原文吗？
 
-我用 20 道自编题比较检索方案。加入 BGE 后，首位命中从 1 题增至 14 题，延迟也随之上升。
-
-`Python`　`FastAPI`　`TypeScript`　`Vue 3`　`Three.js`　`Godot`
+我用 20 道自编口语题测试本地协作工具。加入 BGE 语义检索后，目标资料排在第一位的题数从 1 增至 14，但延迟也随之上升。我保留了开关，让使用者按需启用语义检索。
