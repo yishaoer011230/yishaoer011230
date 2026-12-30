@@ -11,7 +11,7 @@
 
 <!-- 私有项目。仅展示模拟数据与脱敏片段，不公开生产环境链接、设备资料或公司源码。 -->
 
-<p align="center"><img src="./rack-to-archive.webp" width="100%" alt="三维资产总览 · 环绕园区沙盘，进入机房拆解单机，服务器推入机柜，镜头从档案抽屉拉远，展现档案馆。模拟数据。"></p>
+<p align="center"><img src="./rack-light.webp" width="100%" alt="三维资产总览 · 环绕园区沙盘，进入机房拆解单机，服务器推入机柜，镜头从档案抽屉拉远，展现档案馆。模拟数据。"></p>
 
 [查看园区总览大图](./overview-888.jpg)　 /　 [查看档案馆内景](./archive-hall.jpg)
 
@@ -29,11 +29,11 @@
 ### 交互主页与像素动画
 
 <p align="center">
-  <a href="https://yishaoer011230.github.io/gacha-park/"><strong>仲夏夜 · 体验交互主页</strong></a>　 /　 <a href="https://github.com/yishaoer011230/gacha-park">查看源码</a>　 /　 <a href="./ddwo-60s.webp"><strong>哒哒坞 · 60 秒精华</strong></a>
+  <a href="https://yishaoer011230.github.io/gacha-park/"><strong>仲夏夜 · 体验交互主页</strong></a>　 /　 <a href="https://github.com/yishaoer011230/gacha-park">查看源码</a>　 /　 <a href="./ddwo-60s-light.webp"><strong>哒哒坞 · 60 秒精华</strong></a>
 </p>
 
 <p align="center">
-  <a href="https://yishaoer011230.github.io/gacha-park/"><img src="./gacha.gif" alt="仲夏夜 · 游乐园从白昼到入夜" width="50%"></a><a href="https://raw.githubusercontent.com/yishaoer011230/DDWo/main/%E5%93%92%E5%93%92%E5%9D%9E%E4%BB%8B%E7%BB%8D%E7%9F%AD%E7%89%87_V0.15.mp4"><img src="./ddwo-60s.webp" alt="哒哒坞 · 60 秒精华，三扇门、南瓜广场与深夜亮灯。点击下载原声全片。" width="50%"></a>
+  <a href="https://yishaoer011230.github.io/gacha-park/"><img src="./gacha-light.webp" alt="仲夏夜 · 游乐园从白昼到入夜" width="50%"></a><a href="https://raw.githubusercontent.com/yishaoer011230/DDWo/main/%E5%93%92%E5%93%92%E5%9D%9E%E4%BB%8B%E7%BB%8D%E7%9F%AD%E7%89%87_V0.15.mp4"><img src="./ddwo-60s-light.webp" alt="哒哒坞 · 60 秒精华，三扇门、南瓜广场与深夜亮灯。点击下载原声全片。" width="50%"></a>
 </p>
 
 <p align="center"><a href="https://raw.githubusercontent.com/yishaoer011230/DDWo/main/%E5%93%92%E5%93%92%E5%9D%9E%E4%BB%8B%E7%BB%8D%E7%9F%AD%E7%89%87_V0.15.mp4"><strong>哒哒坞 · 下载原声全片</strong></a>　 02:14　 /　 1080p　 /　 MP4</p>
