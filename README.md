@@ -5,6 +5,24 @@
   </picture>
 </p>
 
+### [魔法办事处 · Magic Bureau](https://github.com/yishaoer011230/magic-bureau)
+
+我把 AI 协作工作台做成了一座像素学院。点开自习室里的教员，就能看见它负责的任务和能读的项目资料。切回工程台，我可以逐行批注代码，对照浏览器实测截图，决定要不要把改动保存到本地分支。
+
+<p align="center">
+  <a href="https://github.com/yishaoer011230/magic-bureau/blob/main/academy.png"><img src="https://github.com/yishaoer011230/magic-bureau/raw/main/academy.png" width="49%" alt="夜读学院 · 在雨夜自习室查看 AI 角色和派发任务"></a>
+  <a href="https://github.com/yishaoer011230/magic-bureau/blob/main/engineering.png"><img src="https://github.com/yishaoer011230/magic-bureau/raw/main/engineering.png" width="49%" alt="工程台 · 核对夜读馆预约页面的桌面和手机实测结果"></a>
+</p>
+
+[查看项目与验收示例](https://github.com/yishaoer011230/magic-bureau#readme)　·　开发中，截图来自 TeamDesk 开发版，使用合成数据。
+
+<details>
+<summary>检索实验 · 用口语提问，能找到原文吗？</summary>
+
+我用 20 道自编口语题测试本地协作工具。加入 BGE 语义检索后，目标资料排在第一位的题数从 1 增至 14，但延迟也随之上升。我保留了开关，让使用者按需启用语义检索。
+
+</details>
+
 ### 三维资产总览 · Three.js
 
 🔒 **公司内部项目**　源码与业务数据保密。888 台服务器及经营指标均为模拟数据，档案馆仅展示空柜。
@@ -41,10 +59,6 @@
 **仲夏夜**　我用 Three.js 和 GSAP 把个人主页做成了一台扭蛋机。转动星形摇柄，就能抽到一个项目。
 
 **哒哒坞**　我把日常记忆放进掌机世界。一片落叶成了小屋的屋顶，一年后它还在那里。　[制作记录](https://github.com/yishaoer011230/DDWo)
-
-### TeamDesk · 用口语提问，能找到原文吗？
-
-我用 20 道自编口语题测试本地协作工具。加入 BGE 语义检索后，目标资料排在第一位的题数从 1 增至 14，但延迟也随之上升。我保留了开关，让使用者按需启用语义检索。
 
 <details>
 <summary>产品设计、数据分析与交付经验</summary>
