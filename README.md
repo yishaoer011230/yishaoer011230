@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./forest.svg" alt="yishaoer011230 · AI 应用与创意编程｜Python、TypeScript、Vue 3、FastAPI、Three.js、GSAP 与 Godot">
+  <img width="100%" src="./panda-toast.svg" alt="Yishao · 抱吐司的字符小熊猫 · AI 应用与创意编程｜Python、TypeScript、Vue 3、FastAPI、Three.js、GSAP 与 Godot">
 </p>
 
 <p align="center">
