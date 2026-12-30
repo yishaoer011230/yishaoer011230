@@ -29,18 +29,18 @@
 ### 交互主页与像素动画
 
 <p align="center">
-  <a href="https://yishaoer011230.github.io/gacha-park/"><strong>仲夏夜 · 体验交互主页</strong></a>　 /　 <a href="https://github.com/yishaoer011230/gacha-park">查看源码</a>　 /　 <a href="https://github.com/yishaoer011230/DDWo"><strong>哒哒坞 · 作品与版本记录</strong></a>
+  <a href="https://yishaoer011230.github.io/gacha-park/"><strong>仲夏夜 · 体验交互主页</strong></a>　 /　 <a href="https://github.com/yishaoer011230/gacha-park">查看源码</a>　 /　 <a href="./ddwo-60s.webp"><strong>哒哒坞 · 60 秒精华</strong></a>
 </p>
 
 <p align="center">
-  <a href="https://yishaoer011230.github.io/gacha-park/"><img src="./gacha.gif" alt="仲夏夜 · 游乐园从白昼到入夜" width="50%"></a><a href="https://raw.githubusercontent.com/yishaoer011230/DDWo/main/%E5%93%92%E5%93%92%E5%9D%9E%E4%BB%8B%E7%BB%8D%E7%9F%AD%E7%89%87_V0.15.mp4"><img src="./ddwo-full.webp" alt="哒哒坞 · 2 分 14 秒完整动画，无声循环，点击下载原声版" width="50%"></a>
+  <a href="https://yishaoer011230.github.io/gacha-park/"><img src="./gacha.gif" alt="仲夏夜 · 游乐园从白昼到入夜" width="50%"></a><a href="https://raw.githubusercontent.com/yishaoer011230/DDWo/main/%E5%93%92%E5%93%92%E5%9D%9E%E4%BB%8B%E7%BB%8D%E7%9F%AD%E7%89%87_V0.15.mp4"><img src="./ddwo-60s.webp" alt="哒哒坞 · 60 秒精华，三扇门、南瓜广场与深夜亮灯。点击下载原声全片。" width="50%"></a>
 </p>
 
-<p align="center"><a href="https://raw.githubusercontent.com/yishaoer011230/DDWo/main/%E5%93%92%E5%93%92%E5%9D%9E%E4%BB%8B%E7%BB%8D%E7%9F%AD%E7%89%87_V0.15.mp4"><strong>哒哒坞 · 下载原声完整版</strong></a>　 02:14　 /　 1080p　 /　 MP4</p>
+<p align="center"><a href="https://raw.githubusercontent.com/yishaoer011230/DDWo/main/%E5%93%92%E5%93%92%E5%9D%9E%E4%BB%8B%E7%BB%8D%E7%9F%AD%E7%89%87_V0.15.mp4"><strong>哒哒坞 · 下载原声全片</strong></a>　 02:14　 /　 1080p　 /　 MP4</p>
 
 **仲夏夜**　我用 Three.js 和 GSAP 把个人主页做成了一台扭蛋机。转动星形摇柄，就能抽到一个项目。
 
-**哒哒坞**　我把日常记忆放进掌机世界。一片落叶成了小屋的屋顶，一年后它还在那里。
+**哒哒坞**　我把日常记忆放进掌机世界。一片落叶成了小屋的屋顶，一年后它还在那里。　[制作记录](https://github.com/yishaoer011230/DDWo)
 
 ### TeamDesk · 用口语提问，能找到原文吗？
 
